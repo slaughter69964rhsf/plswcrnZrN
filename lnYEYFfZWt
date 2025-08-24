@@ -1,0 +1,22 @@
+```python
+import random
+
+# Generate a random number between 1 and 10
+random_number = random.randint(1, 10)
+
+# Create a list of random letters
+random_letters = [chr(random.randint(97, 122)) for _ in range(5)]
+
+# Shuffle the list of random letters
+random.shuffle(random_letters)
+
+# Print the random number
+print("Random number:", random_number)
+
+# Print the shuffled list of random letters
+print("Random letters:", random_letters)
+
+# Create a random sentence
+sentence = " ".join([chr(random.randint(97, 122)).upper() + chr(random.randint(97, 122)) for _ in range(3)])
+print("Random sentence:", sentence)
+```
